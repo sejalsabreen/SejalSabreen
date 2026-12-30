@@ -1,7 +1,8 @@
-- 👋 Hi, I’m @sejalsabreen
-- 👩‍💻 Computer Science and Engineering student
-- 👀 I’m interested in Software Development and AI
-- 🌱 I’m currently learning DSA and System Design
-- 💻 I enjoy building Full Stack applications
-- 💞️ I’m looking to collaborate on innovative tech projects
-- 📫 How to reach me: sejalsabreen.official@gmail.com
+- 👋 Hi, I’m Sejal Sabreen
+- 🎓 Final-year Computer Science and Engineering student
+- 👀 Interested in Software Engineering, Full Stack Development and AI
+- 💻 I enjoy building applications that solve real-world problems
+- 🌱 Currently exploring Agentic AI and System Design
+- 🔬 Passionate about research and emerging technologies
+- 🤝 Open to exciting opportunities and meaningful collaborations
+- 📫 Reach me at: sabriheer55@gmail.com
