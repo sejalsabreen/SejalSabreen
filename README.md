@@ -5,4 +5,4 @@
 - 🌱 Currently exploring Agentic AI and System Design
 - 🔬 Passionate about research and emerging technologies
 - 🤝 Open to exciting opportunities and meaningful collaborations
-- 📫 Reach me at: sabriheer55@gmail.com
+- 📫 Reach me at: sejalsabreen.official@gmail.com
